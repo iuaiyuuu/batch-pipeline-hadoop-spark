@@ -80,7 +80,8 @@ Lima task analisis dijalankan secara identik pada ketiga pipeline untuk memastik
 
 ### Grafik Perbandingan Performa
 
-![Perbandingan Performa MapReduce vs Spark RDD vs Spark DataFrame](performance_comparison.png)
+<img width="1389" height="1769" alt="performance_comparison" src="https://github.com/user-attachments/assets/43b0452c-2a7a-484c-a12c-1a7633ef3860" />
+
 
 *Grafik menampilkan perbandingan execution time, memory peak usage, dan throughput dari ketiga pipeline pada kelima task analisis.*
 
