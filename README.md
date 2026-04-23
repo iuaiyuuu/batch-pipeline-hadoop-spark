@@ -44,24 +44,6 @@ Contoh:
 
 ---
 
-## Struktur Repository
-
-```
-.
-README.md
-notebook/
-    batch_pipeline_comparison.ipynb
-results/
-    performance_comparison.png
-    result_execution_time.csv
-    result_memory_usage.csv
-    result_throughput.csv
-references/
-    jurnal_referensi.md
-```
-
----
-
 ## Task Analisis yang Dijalankan
 
 Lima task analisis dijalankan secara identik pada ketiga pipeline untuk memastikan perbandingan yang adil.
@@ -98,7 +80,7 @@ Lima task analisis dijalankan secara identik pada ketiga pipeline untuk memastik
 
 ### Grafik Perbandingan Performa
 
-![Perbandingan Performa MapReduce vs Spark RDD vs Spark DataFrame](results/performance_comparison.png)
+![Perbandingan Performa MapReduce vs Spark RDD vs Spark DataFrame](performance_comparison.png)
 
 *Grafik menampilkan perbandingan execution time, memory peak usage, dan throughput dari ketiga pipeline pada kelima task analisis.*
 
@@ -141,33 +123,6 @@ Berdasarkan hasil eksperimen pada dataset NASA HTTP Server Access Log dengan 3.4
 3. **Hadoop MapReduce** tetap relevan pada skenario di mana dataset sangat besar melebihi kapasitas RAM cluster, karena model disk-based processing-nya lebih toleran terhadap keterbatasan memori.
 
 4. Untuk kasus penggunaan umum seperti analisis log server, laporan harian, dan agregasi data batch, **Apache Spark dengan DataFrame API** adalah rekomendasi utama karena menggabungkan kecepatan tinggi, kemudahan implementasi, dan efisiensi resource.
-
----
-
-## Cara Menjalankan
-
-### Prasyarat
-
-- Google Colab (direkomendasikan) atau Jupyter Notebook dengan Python 3.10+
-- Koneksi internet untuk download dataset dan library
-
-### Langkah Eksekusi
-
-1. Buka file `notebook/batch_pipeline_comparison.ipynb` di Google Colab
-2. Jalankan setiap cell secara berurutan dari Cell 1 hingga Cell 17
-3. Cell 1 akan menginstall semua library yang diperlukan (pyspark, mrjob, psutil)
-4. Cell 3 akan mengunduh dataset NASA HTTP Log secara otomatis
-5. Hasil grafik dan CSV akan tersimpan otomatis setelah Cell 15 dan 16 selesai
-
-### Library yang Digunakan
-
-| Library | Versi | Fungsi |
-|---|---|---|
-| pyspark | 3.5.0 | Spark RDD dan DataFrame engine |
-| mrjob | latest | Simulasi Hadoop MapReduce |
-| psutil | latest | Monitoring memory usage |
-| pandas | latest | Tabel dan analisis data |
-| matplotlib | latest | Visualisasi grafik |
 
 ---
 
